@@ -1,86 +1,101 @@
-📱 Mobile Sales Dashboard
-📌 Project Overview
-This project is an Excel-based Mobile Sales Dashboard created to analyze mobile phone sales data and generate business insights for an e-commerce company.
+# 📱 Mobile Sales Dashboard
 
-The dashboard helps track:
+## 📌 Project Overview
+The Mobile Sales Dashboard is an interactive Microsoft Excel project developed to analyze mobile phone sales data and generate meaningful business insights. This dashboard provides a clear visualization of sales performance, customer preferences, pricing trends, and overall business performance to support data-driven decision-making.
 
-Sales performance of mobile brands
-Revenue analysis
-Customer preferences
-Pricing & discount impact
-Product ratings and reviews
-Market trends
-This project was built using Microsoft Excel (Pivot Tables, Charts, Dashboard Visualization).
+## 🎯 Project Objective
+The primary objective of this project is to analyze mobile sales data and help businesses:
 
-🎯 Objective
-The objective of this project is to analyze mobile sales data and provide insights that can help businesses:
+- Improve product strategy
+- Optimize pricing and discount decisions
+- Understand customer buying behavior
+- Identify top-performing brands and models
+- Increase sales and revenue
+- Support business decision-making through interactive dashboards
 
-Improve product offerings
-Optimize pricing strategy
-Understand customer preferences
-Identify top-performing brands and models
-Improve discount and marketing campaigns
-📊 Business Problem
-An e-commerce company wants to analyze its mobile phone sales data to improve:
+## 📊 Business Problem
+An e-commerce company wants to monitor and analyze mobile phone sales across different brands and models. The goal is to understand customer preferences, evaluate discount effectiveness, identify best-selling products, and improve overall business performance using data analytics.
 
-Product strategy
-Discount optimization
-Customer satisfaction
-Brand performance tracking
-Revenue growth
-The dashboard provides a data-driven solution for decision-making.
+## 🛠 Tools & Technologies Used
+- Microsoft Excel
+- Pivot Tables
+- Pivot Charts
+- Slicers
+- Data Cleaning
+- Conditional Formatting
+- Excel Formulas
+- Interactive Dashboard Design
 
-🛠 Tools & Technologies Used
-Microsoft Excel
-Pivot Tables
-Pivot Charts
-Data Cleaning
-Dashboard Design
-Data Analysis
-📂 Dataset Features
-The dataset contains mobile phone sales information such as:
+## 📂 Dataset Features
+The dataset includes the following information:
 
-Brand
-Model
-Base Color
-Processor
-Screen Size
-ROM
-RAM
-Display Size
-Rear Camera
-Front Camera
-Battery Capacity
-Ratings
-Number of Ratings
-Sales Price
-Discount Percentage
-Sales Quantity
-Revenue
-📈 Key Analysis Performed
-A. Sales Performance
-Identified the highest-selling brand
-Found top-performing mobile models
-Calculated average sales by brand
-B. Pricing & Discounts
-Compared discount percentages across brands
-Analyzed impact of discounts on sales
-C. Customer Preferences
-Most preferred RAM sizes
-Battery capacity vs sales relationship
-Feature preference trends
-D. Customer Feedback
-Highest-rated brands
-Models with maximum customer reviews
-E. Market Trends
-Brand popularity comparison
-Revenue growth insights
-📌 Dashboard Insights
-The dashboard helps answer:
+- Brand
+- Model
+- Color
+- Processor
+- Display Size
+- RAM
+- ROM
+- Rear Camera
+- Front Camera
+- Battery Capacity
+- Ratings
+- Number of Reviews
+- Selling Price
+- Discount Percentage
+- Sales Quantity
+- Total Revenue
 
-✔ Which brand generated the highest revenue?
-✔ Which mobile model has maximum sales?
-✔ Do higher discounts increase sales?
-✔ Which RAM size is most popular?
-✔ Does battery capacity influence customer buying decisions?
-✔ Which brand has the best customer ratings?
+## 📈 Key Analysis Performed
+
+### 📌 Sales Performance
+- Identified top-selling mobile brands
+- Analyzed best-performing mobile models
+- Compared sales across different brands
+- Evaluated overall revenue generation
+
+### 💰 Pricing & Discount Analysis
+- Compared discount percentages across brands
+- Measured the impact of discounts on sales
+- Identified profitable pricing strategies
+
+### 👥 Customer Preference Analysis
+- Most preferred RAM and storage variants
+- Popular battery capacities
+- Feature-based buying trends
+
+### ⭐ Customer Feedback Analysis
+- Highest-rated mobile brands
+- Products with the maximum customer reviews
+- Customer satisfaction comparison
+
+### 📊 Market Trend Analysis
+- Brand popularity comparison
+- Revenue trend analysis
+- Sales performance insights
+
+## 📌 Dashboard Insights
+
+The dashboard answers important business questions such as:
+
+- Which mobile brand generated the highest revenue?
+- Which mobile model achieved the highest sales?
+- How do discounts affect sales performance?
+- Which RAM and storage variants are most preferred?
+- Does battery capacity influence customer buying decisions?
+- Which brands receive the highest customer ratings?
+- Which products contribute the most to total revenue?
+
+## ✨ Key Features
+- Interactive Excel Dashboard
+- Dynamic Filters using Slicers
+- KPI Cards
+- Pivot Tables & Pivot Charts
+- Clean and Professional Dashboard Design
+- Easy-to-understand Business Insights
+
+## 🎯 Conclusion
+This project demonstrates how Microsoft Excel can be used as a powerful business intelligence tool for analyzing sales data, identifying market trends, and supporting strategic business decisions through interactive dashboards.
+
+## 👨‍💻 Author
+**Rajat Bhandari**
